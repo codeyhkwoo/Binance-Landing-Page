@@ -1,0 +1,80 @@
+:root {
+    --bg-dark: #0b0e11;
+    --nav-bg: #181a20;
+    --card-bg: #1e2329;
+    --binance-yellow: #FCD535;
+    --text-white: #EAECEF;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    font-family: 'Segoe UI', sans-serif;
+    user-select: none;
+}
+
+.navbar {
+    background-color: var(--nav-bg);
+    position: sticky;
+    top: 0;
+    z-index: 102;
+}
+
+.logo-text {
+    color: var(--binance-yellow);
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.main-links .nav-link {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-white) !important;
+}
+
+.nav-link i {
+    font-size: 10px;
+    margin-left: 2px;
+}
+
+.login-link {
+    font-size: 14px;
+    color: var(--text-white) !important;
+}
+
+.btn-yellow {
+    background-color: var(--binance-yellow);
+    color: #000;
+    border: none;
+    border-radius: 6px;
+}
+
+.social-btn {
+    width: 45px;
+    height: 45px;
+    background-color: #2b3139;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: var(--binance-yellow);
+}
+
+.market-card {
+    background-color: var(--card-bg);
+    border-radius: 20px;
+}
+
+.tab-active {
+    border-bottom: 3px solid var(--binance-yellow);
+    padding-bottom: 5px;
+}
+
+.award i {
+    opacity: 0.8;
+}
